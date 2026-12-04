@@ -77,7 +77,7 @@ My research interests include large dynamic graph processing, temporal graph neu
  <p></p>  
 
  
-22\. **A New Perspective on Target-Conditioned Structural Dynamics for Link Prediction in Dynamic Graphs** 
+22\. **A New Perspective on Target-Conditioned Structural Dynamics for Link Prediction in Dynamic Graphs** [[PDF](https://neurips.cc/virtual/2026/loc/sydney/poster/151703)]
     
    &nbsp;&nbsp;&nbsp;&nbsp; **Yuanyuan Xu**, Yin Chen, Yingxuan Li, Wenjie Zhang, Xuemin Lin, Ying Zhang
     
@@ -86,7 +86,7 @@ My research interests include large dynamic graph processing, temporal graph neu
  <p></p>   
  
 
-21\. **Long-Horizon Agency Belongs in the Harness, Not the Context Window Only** 
+21\. **Long-Horizon Agency Belongs in the Harness, Not the Context Window Only** [[PDF](https://neurips.cc/virtual/2026/loc/sydney/poster/139997)]
     
    &nbsp;&nbsp;&nbsp;&nbsp; Yi Han\*, **Yuanyuan Xu\***, Jusheng Zhang, Wenhao Wang
     
@@ -95,7 +95,7 @@ My research interests include large dynamic graph processing, temporal graph neu
  <p></p>   
  
 
-20\. **TRACE: Tourism Recommendation with Accountable Citation Evidence** 
+20\. **TRACE: Tourism Recommendation with Accountable Citation Evidence** [[PDF](https://neurips.cc/virtual/2026/loc/sydney/poster/139280)]
     
    &nbsp;&nbsp;&nbsp;&nbsp; Zixu Zhao, Sijin Wang, Yu Hou, **Yuanyuan Xu**, Yufan Sheng, Xike Xie, Wenjie Zhang, Won-Yong Shin, Xin Cao
     
