@@ -1,0 +1,206 @@
+---
+layout: homepage
+permalink: /
+title: "Yuanyuan Xu"
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<main id="main" class="bounds">
+  <section class="hero" id="about-me" aria-labelledby="name">
+    <div class="intro">
+      <div class="appointment"><span>Postdoctoral Fellow</span><span>UNSW Sydney</span></div>
+      <h1 id="name">Yuanyuan <i>Xu</i></h1>
+      <p class="statement">I study how evolving interactions in <em>dynamic graphs</em> predict new links, reveal anomalies, and shape learning in <em>AI agents</em>.</p>
+      <div class="contact">
+        <a href="mailto:yuanyuan.xu@unsw.edu.au"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Email</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=E6tCdYIAAAAJ&amp;hl=zh-CN"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>Google Scholar</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://github.com/LuckyGirl-XU"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>GitHub</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/yuanyuan-xu-64ab62265"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>LinkedIn</a>
+        <button class="bio-toggle disclosure" type="button" aria-expanded="false" aria-controls="bio">Bio <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      </div>
+    </div>
+    <figure class="portrait">
+      {% include homepage/portrait-lines.html %}
+      <div class="arch"><img src="/images/android-chrome-512x512.png" width="512" height="512" alt="Yuanyuan Xu" fetchpriority="high"></div>
+    </figure>
+    <div id="bio" class="bio">
+      <h2>About me</h2>
+      <div>
+        <p>I am a Postdoctoral Fellow at the University of New South Wales (UNSW Sydney), where I also earned my PhD. My supervisors were Professors <a target="_blank" rel="noopener noreferrer" href="https://cgi.cse.unsw.edu.au/~zhangw/">Wenjie Zhang</a>, <a target="_blank" rel="noopener noreferrer" href="https://www.acem.sjtu.edu.cn/en/faculty/linxuemin.html">Xuemin Lin</a> and <a target="_blank" rel="noopener noreferrer" href="https://profiles.uts.edu.au/Ying.Zhang">Ying Zhang</a>.</p>
+        <p>My research spans large-scale dynamic graph processing, temporal graph neural networks, large language models for dynamic graphs and multi-agent systems.</p><p><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/yuanyuan-xu-64ab62265">LinkedIn {% include homepage/arrow-up-right.html %}</a></p>
+      </div>
+    </div>
+  </section>
+  <section id="research" class="section focus" aria-labelledby="focus-heading">
+    <div class="heading">
+      <h2 id="focus-heading">Research focus</h2>
+      <a class="action" href="#pubs" data-jump="all">View papers <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <div class="fields">
+      <a class="field" href="#pubs" data-jump="dynamic">
+        {% include homepage/dynamic-graphs.html %}
+        <div><h3>Dynamic graph learning <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></h3><p>What can past interactions tell us about the next link in a network?</p></div>
+      </a>
+      <a class="field" href="#pubs" data-jump="agents">
+        {% include homepage/ai-agents.html %}
+        <div><h3>Self-evolving agents <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></h3><p>How do AI agents update their memories, tools and workflows?</p></div>
+      </a>
+      <div class="field applications">
+        {% include homepage/applications.html %}
+        <div><h3><a href="#pubs" data-jump="applications">Applications <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></a></h3><p><a href="#pubs" data-jump="anomaly">Anomaly detection</a>, <a href="#pubs" data-jump="links">link prediction</a> and <a href="#pubs" data-jump="recommend">recommendation</a> in evolving networks.</p></div>
+      </div>
+    </div>
+  </section>
+  <div class="section updates" id="news">
+    <section aria-labelledby="news-title" class="news-block">
+      <div class="heading"><h2 id="news-title">News</h2><span class="year">2026</span></div>
+      <ul class="timeline" id="timeline">
+        <li><time datetime="2026-11">Nov 2026</time><div>I’ll serve as an Area Chair for <strong>DASFAA 2027</strong>.</div></li>
+        <li><time datetime="2026-11">Nov 2026</time><div><strong>Learning on Graphs 2026</strong> recognized me as one of its top Area Chairs.</div></li>
+        <li><time datetime="2026-11">Nov 2026</time><div><strong>KDD 2027</strong> accepted our paper on <a href="#pub-23">anomaly detection in dynamic graphs</a>.</div></li>
+        <li><time datetime="2026-10">Oct 2026</time><div>I received research support through OpenAI’s <strong>ChatGPT for Academic Researchers</strong> program.</div></li>
+        <li><time datetime="2026-09">Sep 2026</time><div><strong>NeurIPS 2026</strong> accepted three of our papers on <a href="#pub-22">link prediction</a>, <a href="#pub-21">long-horizon agents</a> and <a href="#pub-20">tourism recommendation</a>.</div></li>
+        <li><time datetime="2026-07">Jul 2026</time><div>I’ll serve as an Area Chair for <strong>LoG 2026</strong>.</div></li>
+        <li><time datetime="2026-06">Jun 2026</time><div>Our survey on <a href="#pre-2">self-evolving agents as dynamic graph transformation</a> is available on <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2608.18104">arXiv</a>.</div></li>
+        <li><time datetime="2026-05">May 2026</time><div><strong>SIGKDD 2026</strong> accepted our paper on <a href="#pub-19">mitigating anomaly hallucination</a>.</div></li>
+        <li><time datetime="2026-01">Jan 2026</time><div><strong>The Web Conference 2026</strong> accepted our paper on <a href="#pub-18">temporal graph filtering</a>.</div></li>
+        <li><time datetime="2026-01">Jan 2026</time><div>Happy New Year!</div></li>
+      </ul>
+      <button class="action disclosure" type="button" id="news-more" aria-controls="timeline" aria-expanded="false"><span>All 10 updates</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    </section>
+    <aside class="resources" aria-labelledby="open-heading">
+      <h2 id="open-heading">Open resources</h2>
+      <article>
+        <h3><a target="_blank" rel="noopener noreferrer" href="https://luckygirl-xu.github.io/Awesome-Agent-Dynamic-Graphs/">Self-evolving agents {% include homepage/arrow-up-right.html %}</a></h3>
+        <p>Our survey and reading list trace how agents change their memories, tools and collaborations through graph transformations.</p>
+        <div class="project-links"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2608.18104">Paper {% include homepage/arrow-up-right.html %}</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/LuckyGirl-XU/Awesome-Agent-Dynamic-Graphs">GitHub {% include homepage/arrow-up-right.html %}</a></div>
+      </article>
+      <article>
+        <h3><a target="_blank" rel="noopener noreferrer" href="https://luckygirl-xu.github.io/Awesome-DynamicGraphLearning/">Dynamic graph learning {% include homepage/arrow-up-right.html %}</a></h3>
+        <p>A curated collection of papers, datasets, code and benchmarks for learning on temporal and dynamic graphs.</p>
+        <div class="project-links"><a target="_blank" rel="noopener noreferrer" href="https://luckygirl-xu.github.io/Awesome-DynamicGraphLearning/">Paper explorer {% include homepage/arrow-up-right.html %}</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/LuckyGirl-XU/Awesome-DynamicGraphLearning">GitHub {% include homepage/arrow-up-right.html %}</a></div>
+      </article>
+      <p class="invitation">Contributions to both collections are welcome.</p>
+    </aside>
+  </div>
+  <section class="section bibliography" id="pubs" aria-labelledby="pubs-title">
+    <div class="heading pub-heading">
+      <h2 tabindex="-1" id="pubs-title">Publications</h2>
+      <div class="kinds" role="group" aria-label="Publication type">
+        <button type="button" data-kind="all" aria-pressed="true">All <span>25</span></button>
+        <button type="button" data-kind="pub" aria-pressed="false">Papers <span>23</span></button>
+        <button type="button" data-kind="pre" aria-pressed="false">Preprints <span>2</span></button>
+      </div>
+    </div>
+    <div id="filters">
+      <div class="filter" role="group" aria-labelledby="topic-label">
+        <h3 id="topic-label">Topics</h3>
+        <div class="options"><button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="dynamic">Dynamic graphs</button>
+<button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="agents">AI agents</button>
+<button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="language">Language models</button>
+<button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="representation">Graph representation</button>
+<button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="knowledge">Knowledge graphs</button>
+<button type="button" class="opt" aria-pressed="false" data-group="topic" data-tag="features">Feature learning</button></div>
+      </div>
+      <div class="filter" role="group" aria-labelledby="app-label">
+        <h3 id="app-label">Applications</h3>
+        <div class="options"><button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="anomaly">Anomaly detection</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="links">Link prediction</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="recommend">Recommendation</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="ranking">Ranking</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="query">Query answering</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="science">AI for science</button>
+<button type="button" class="opt" aria-pressed="false" data-group="application" data-tag="vision">3D recognition</button></div>
+      </div>
+      <div class="filter-footer">
+        <p id="results" role="status" aria-live="polite"></p>
+        <button type="button" id="reset" class="action" hidden>Clear filters <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+    </div>
+    <p class="legend"><sup>*</sup> Co-first author &nbsp;·&nbsp; <sup>#</sup> Corresponding author &nbsp;·&nbsp; These marks also indicate work with students I mentored.</p>
+    <div class="catalog">
+      <section id="preprint" class="group" aria-labelledby="pre-heading">
+        <h3 id="pre-heading">Preprints <span>2</span></h3>
+        {% include homepage/preprints.html %}
+      </section>
+      <section class="group" id="articles" aria-labelledby="journal-heading">
+        <h3 id="journal-heading">Conference &amp; journal papers <span>23</span></h3>
+        {% include homepage/papers.html %}
+      </section>
+    </div>
+    <button id="older" class="action disclosure" type="button" aria-controls="articles" aria-expanded="false"><span>Show 14 earlier papers</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <p id="nothing" hidden>No papers match this combination. Try removing a topic or application.</p>
+  </section>
+  <section class="section service" id="academic-services" aria-labelledby="service-title">
+    <div class="heading"><h2 id="service-title">Academic service</h2></div>
+    <div class="service-grid">
+      <div class="chairs">
+        <h3>Area Chair</h3>
+        <ul class="roles">
+          <li><span>Learning on Graphs (LoG)</span><span>2026</span></li>
+          <li><span>DASFAA</span><span>2027</span></li>
+        </ul>
+        <h3>Session Chair</h3>
+        <ul class="roles">
+          <li><span>ACM The Web Conference</span><span>2026</span></li>
+          <li><span>ACM SIGKDD</span><span>2026</span></li>
+          <li><span>Australasian Database Conference</span><span>2025</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Program Committee</h3>
+        <ul class="roles committee">
+          <li><abbr title="Annual Conference on Neural Information Processing Systems (NeurIPS)">NeurIPS</abbr><span>2024–2026</span></li>
+          <li><abbr title="International Joint Conference on Artificial Intelligence (IJCAI)">IJCAI</abbr><span>2021, 2022, 2024, 2025</span></li>
+          <li><abbr title="International Conference on Machine Learning (ICML)">ICML</abbr><span>2025</span></li>
+          <li><abbr title="ACM SIGKDD">KDD</abbr><span>2025–2027</span></li>
+          <li><abbr title="ACM The Web Conference (WWW)">The Web Conference</abbr><span>2025–2027</span></li>
+          <li><abbr title="International Conference on Learning Representations (ICLR)">ICLR</abbr><span>2025–2027</span></li>
+          <li><abbr title="Annual AAAI Conference on Artificial Intelligence (AAAI)">AAAI</abbr><span>2026, 2027</span></li>
+          <li><abbr title="AISTATS">AISTATS</abbr><span>2025, 2026</span></li>
+          <li><abbr title="Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)">PAKDD</abbr><span>2026</span></li>
+          <li><abbr title="APWeb-WAIM Conference">APWeb-WAIM</abbr><span>2024</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Journal reviewer</h3>
+        <ul class="journals">
+          <li>Transactions on Knowledge Discovery from Data</li>
+          <li>Transactions on Neural Networks and Learning Systems</li>
+          <li>Knowledge-based Systems</li>
+          <li>Neural Networks</li>
+          <li>Neurocomputing</li>
+          <li>Pattern Recognition</li>
+          <li>Internet of Things</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section teaching" id="teaching" aria-labelledby="teaching-title">
+    <h2 id="teaching-title">Teaching</h2>
+    <ul class="courses">
+      <li><h3>Big Data Management</h3><span class="course-code">COMP9313</span><span class="school">UNSW Sydney</span><span class="role">Tutor</span></li>
+      <li><h3>Database Systems</h3><span class="course-code">COMP9311</span><span class="school">UNSW Sydney</span><span class="role">Tutor</span></li>
+      <li><h3>Machine Learning</h3><span class="school">Nankai University</span><span class="role">Tutor</span></li>
+    </ul>
+  </section>
+  <section class="section honors" id="honors-awards" aria-labelledby="honors-title">
+    <h2 id="honors-title">Honors &amp; awards</h2>
+    <ul class="awards">
+      <li>Top Area Chair, Learning on Graphs 2026</li>
+      <li>OpenAI ChatGPT for Academic Researchers</li>
+      <li>Top Reviewer, NeurIPS 2026</li>
+      <li><a target="_blank" rel="noopener noreferrer" href="https://kdd2026.kdd.org/kdd-best-reviewers/">Best Reviewer, KDD 2026 Research Track {% include homepage/arrow-up-right.html %}</a></li>
+      <li>Award for Outstanding Overseas Study Elite</li>
+      <li>AAAI-26 Scholarship &amp; Volunteer Award</li>
+      <li>Google PhD Fellowship 2025, university nomination (top 2)</li>
+      <li>KDD 2025 Student Travel Award</li>
+      <li>Development and Research Training Grant</li>
+      <li>Google Conference Scholarship</li>
+      <li>Outstanding Master’s Thesis Award, Nankai University</li>
+      <li>National Scholarship of China</li>
+    </ul>
+  </section>
+</main>
