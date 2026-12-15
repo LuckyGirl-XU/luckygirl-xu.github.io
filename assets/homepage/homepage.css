@@ -114,7 +114,6 @@ time{color:var(--wine);font-size:14px;font-weight:540;font-variant-numeric:tabul
 .group>h3{display:flex;align-items:baseline;gap:.42em;font-size:26px;font-weight:505;margin-bottom:6px}
 .group h3 span{font-size:14px}
 .paper{display:grid;grid-template-columns:16.5% 1fr auto;gap:16px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line);position:relative}
-.paper:target:before{content:"";position:absolute;inset:12px auto 12px -16px;width:2px;background:var(--wine)}
 .venue{color:var(--wine);font-size:14px;line-height:1.48;font-weight:630;padding-top:2px}
 .venue abbr,.roles abbr{text-decoration:none}
 .venue .special{display:block;color:var(--sub);font-weight:500;font-size:13px;line-height:1.36;margin-top:6px}
@@ -264,7 +263,6 @@ time{color:var(--wine);font-size:14px;font-weight:540;font-variant-numeric:tabul
   .paper-body{grid-column:1/-1;grid-row:2}
   .paper>.permalink{grid-column:2;grid-row:1}
   .paper h4{font-size:21px}
-  .paper:target:before{left:-10px}
   .authors{font-size:13.5px}
   .service-grid>div:last-child{grid-column:auto}
   .journals{columns:auto}
@@ -430,7 +428,6 @@ h1 i{font-family:var(--serif);font-style:italic;font-weight:414;color:var(--wine
 .group>h3{font-size:clamp(25px,2.25vw,30px);border-bottom:1px solid #998979;padding-bottom:16px;line-height:1.16;margin:0;font-weight:470}
 .group>h3 span{color:var(--wine);font-weight:520;vertical-align:super;margin:0;font-size:13px;align-self:start;line-height:1.38}
 .paper{grid-template-columns:15% minmax(0,1fr) 74px;gap:clamp(16px,2vw,35px);padding:clamp(24px,2.2vw,32px) 0;border-color:var(--line)}
-.paper:target:before{width:2px;background:var(--gold)}
 .venue{letter-spacing:.005em;line-height:1.4;font-size:clamp(14px,1.13vw,16px);font-weight:620;padding-top:1px}
 .venue abbr{overflow-wrap:break-word}
 .pub-year{display:block;color:var(--quiet);font-weight:460;letter-spacing:.05em;font-size:14px;margin-top:2px;font-variant-numeric:tabular-nums}
